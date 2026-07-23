@@ -17,7 +17,7 @@ public class App {
         doctor.handleEmergency();
         securityGuard.handleEmergency();
 
-        // Ho deciso avere due rami separati per dimostrare l'uso dell'interfaccia EmergencyResponder. Per il principio DRY avrei dovuto creare una superclasse che comprendesse tutto il personale sanitario e di sicurezza, ma ho preferito mantenere le due gerarchie separate per chiarezza.
+        // Ho deciso avere due rami separati per dimostrare l'uso dell'interfaccia EmergencyResponder su classi che non avessero niente in comune. Per il principio DRY avrei dovuto creare una superclasse che comprendesse tutte le altre.
     }
 }  
 
